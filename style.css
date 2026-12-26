@@ -1,5 +1,5 @@
 *{box-sizing:border-box}body{margin:0;background:#ffc446;color:#3a1a08;font:18px/1.5 "Baloo 2",system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
-main{flex:1;width:100%;max-width:680px;margin:0 auto;padding:28px 20px 24px}h1{font-size:30px;line-height:1.15;margin:4px 0 18px}.hi{font-size:27px;line-height:1.5;font-weight:700;color:#9c1c1c;margin:0 0 8px}.ro{font-weight:600;margin:0 0 20px}
+main{flex:1;width:100%;max-width:680px;margin:0 auto;padding:28px 20px 24px}h1{font-size:30px;line-height:1.15;margin:4px 0 18px}.hi{font-size:27px;line-height:1.5;font-weight:700;color:#9c1c1c;margin:0 0 8px}.ro{font-family:system-ui,sans-serif;font-weight:600;margin:0 0 20px}
 button{font:inherit;font-weight:700;font-size:22px;border:0;border-radius:18px;background:#9c1c1c;color:#fff;padding:16px 28px;min-height:64px;width:100%;cursor:pointer}button:focus-visible,a:focus-visible{outline:4px solid #0a5663;outline-offset:3px}
 label{display:flex;gap:10px;align-items:center;margin:14px 0 0;font-weight:600}input{width:24px;height:24px}
 .sea{background:#0d6e7c;color:#fff;padding:24px 20px 30px}.sea div{max-width:640px;margin:0 auto}.sea b{color:#ffe08a}.sea a{color:#fff}nav{display:flex;justify-content:space-between;gap:12px;margin-top:20px;font-weight:700}nav a{display:inline-block;padding:10px 0}
